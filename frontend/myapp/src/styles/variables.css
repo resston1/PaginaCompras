@@ -1,0 +1,41 @@
+/* styles/variables.css */
+:root {
+  /* Colors */
+  --color-bg: #242424;
+  --color-bg-contrast: #ffffff;
+  --color-text: rgba(255, 255, 255, 0.87);
+  --color-text-dark: #213547;
+  --color-primary: #333333;
+  --color-primary-contrast: #ffffff;
+  --color-accent: #646cff;
+  --color-accent-hover: #535bf2;
+  --color-border: #cccccc;
+  --color-danger: #a50000;
+  --color-danger-bg: #ffefef;
+  --color-danger-border: #ffb3b3;
+  --color-panel: #ffffff;
+  --color-muted: darkgrey;
+  --color-muted-2: lightgrey;
+
+  /* Layout */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --space-xs: 6px;
+  --space-sm: 10px;
+  --space-md: 16px;
+  --space-lg: 20px;
+
+  /* Shadows */
+  --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-bg: #ffffff;
+    --color-text: #213547;
+    --color-primary: #333333;
+    --color-accent: #747bff;
+  }
+}

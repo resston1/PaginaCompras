@@ -1,0 +1,62 @@
+Perfecto, te dejo una lista clara de pasos para ejecutar tu backend de FastAPI cada vez que quieras levantarlo 🚀
+
+---
+
+### ✅ Pasos para ejecutar el backend
+
+1. **Abrir la terminal en la carpeta correcta**
+   Ir a la carpeta `backend` de tu proyecto:
+
+   ```powershell
+   cd C:\Users\PC\Desktop\Portafolio\PaginaCompras\backend
+   ```
+
+2. **(Solo la primera vez) Activar el entorno virtual**
+   Si usás un entorno llamado `mi_entorno` dentro de `backend`:
+
+   ```powershell
+   .\mi_entorno\Scripts\activate
+   ```
+
+   Vas a ver algo así adelante en la terminal:
+
+   ```
+   (mi_entorno) PS C:\Users\PC\Desktop\Portafolio\PaginaCompras\backend>
+   ```
+
+3. **(Solo si faltan librerías) Instalar dependencias**
+
+   ```powershell
+   pip install -r requirements.txt
+   ```
+
+4. **Ejecutar el servidor con Uvicorn**
+   Como `main.py` está dentro de `app`, el comando es:
+
+   ```powershell
+   python -m uvicorn app.main:app --reload
+   ```
+
+5. **Verificar que el servidor arrancó**
+   Si todo está bien, deberías ver en consola:
+
+   ```
+   Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+   ```
+
+6. **Probar en el navegador**
+
+   * Raíz del backend: 👉 [http://127.0.0.1:8000](http://127.0.0.1:8000)
+   * Documentación Swagger: 👉 [http://127.0.0.1:8000/docs](http://127.0.0.1:8000/docs)
+
+7. **Detener el servidor cuando termines**
+   En la terminal, presioná:
+
+   ```
+   CTRL + C
+   ```
+
+---
+
+Con estos pasos ya tenés el backend corriendo siempre.
+👉 ¿Querés que también te arme un *script* (`run_backend.bat`) para que con doble click se ejecute todo sin escribir comandos?

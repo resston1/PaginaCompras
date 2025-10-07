@@ -1,0 +1,45 @@
+/* Article.css */
+.article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background: lightgrey;
+  padding: 20px;
+  margin: 20px;
+}
+
+.article-category {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px;
+}
+
+.article-products-sample {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  background: darkgrey;
+  align-content: center;
+  justify-content: center;
+}
+
+.article-category-title {
+  color: #fff;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+}
+
+.article-loading {
+  padding: 20px;
+  color: #fff;
+}
+
+.article-error {
+  padding: 20px;
+  color: red;
+  background: #fff;
+}

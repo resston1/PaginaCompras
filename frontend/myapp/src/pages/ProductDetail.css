@@ -1,0 +1,88 @@
+/* ProductDetail.css */
+
+.product-detail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+  
+  /* Header superior: botón + título */
+  .product-detail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    margin-bottom: 20px;
+  }
+  
+  .product-detail-header a {
+    border: 2px solid black;
+    padding: 6px 10px;
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+  }
+  
+  .product-detail-header h1 {
+    flex: 1;
+    text-align: center;
+    margin: 0;
+    font-size: 24px;
+  }
+  
+  /* Contenedor principal: descripción a la izquierda, imagen a la derecha */
+  .product-detail-content {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    width: 90%;
+  }
+  
+  /* Lado izquierdo: descripción, precio, botones */
+  .product-detail-info {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    border: 2px solid black;
+    padding: 10px;
+  }
+  
+  .product-detail-info p {
+    margin-bottom: 20px;
+  }
+  
+  .product-price {
+    border: 2px solid black;
+    padding: 8px;
+    margin-bottom: 10px;
+  }
+  
+  .product-actions {
+    display: flex;
+    gap: 10px;
+  }
+  
+  .product-actions button {
+    border: 2px solid black;
+    padding: 8px 12px;
+    background: none;
+    cursor: pointer;
+  }
+  
+  .product-actions input {
+    width: 60px;
+    text-align: center;
+    border: 2px solid black;
+    padding: 6px;
+  }
+  
+  /* Imagen a la derecha */
+  .product-detail-content img {
+    width: 400px;
+    height: 400px;
+    object-fit: contain;
+    border: 2px solid black;
+  }
+  

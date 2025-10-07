@@ -1,0 +1,26 @@
+/* ProductCard.css */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    background: #fff;
+    border-radius: 10px;
+    padding: 2rem;
+    margin: 2rem;
+    transition: transform 0.3s ease;
+    width: 15rem;
+}
+.product-card:hover {
+    transform: scale(1.05);
+}
+
+.product-card img {
+    max-width: 200px;
+    height: auto;
+}
+
+.product-card a:hover {
+    color: Red;
+    text-decoration: none;
+}
